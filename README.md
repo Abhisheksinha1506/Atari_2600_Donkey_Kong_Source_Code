@@ -1,5 +1,8 @@
 # Donkey Kong (Atari 2600) - Source Code Analysis
 
+
+![Atari_2600_Donkey_Kong_Source_Code Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains the original 6502 assembly source code for the Atari 2600 port of **Donkey Kong**. The project was developed for Coleco by Garry Kitchen and others, and this specific listing is dated **February 24, 1983**. It provides a fascinating look into the highly optimized programming required to fit a complex arcade game into the Atari 2600's extremely limited memory (128 bytes of RAM) and ROM space.
 
